@@ -37,6 +37,10 @@ Prérequis : JDK 17 et Android SDK 35.
 
 L’APK de debug est généré dans `app/build/outputs/apk/debug/app-debug.apk`.
 
+## Intégration continue
+
+Le workflow `.github/workflows/android-ci.yml` s’exécute sur les pull requests vers `main` et sur chaque push vers `main`. Il installe JDK 17 et le SDK Android 35, puis lance les tests unitaires, la génération de l’APK debug et Android Lint.
+
 ## Structure
 
 - `IcsParser.kt` : lecture du format iCalendar.
