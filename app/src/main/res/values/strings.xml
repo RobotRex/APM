@@ -1,4 +1,46 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">NetYpareo Agenda</string>
+    <string name="settings">Réglages</string>
+    <string name="refresh">Actualiser</string>
+    <string name="retry">Réessayer</string>
+    <string name="close">Fermer</string>
+    <string name="save_sync">Enregistrer et synchroniser</string>
+    <string name="delete">Supprimer le lien</string>
+    <string name="cancel">Annuler</string>
+    <string name="confirm_delete">Supprimer</string>
+    <string name="add_calendar">Ajouter mon agenda</string>
+    <string name="not_configured_title">Ton agenda NetYpareo, simplement</string>
+    <string name="not_configured_body">Ajoute ton lien iCalendar personnel pour voir tes cours, TP et réunions des 30 prochains jours.</string>
+    <string name="next_30_days">30 prochains jours</string>
+    <string name="syncing">Synchronisation de ton agenda…</string>
+    <string name="no_events">Aucun événement prévu dans les 30 prochains jours.</string>
+    <string name="no_events_filter">Aucun événement dans cette catégorie sur la période.</string>
+    <string name="last_updated">Dernière synchronisation : %1$s</string>
+    <string name="all">Tous</string>
+    <string name="courses">Cours</string>
+    <string name="tp">TP</string>
+    <string name="meetings">Réunions</string>
+    <string name="other">Autres</string>
+    <string name="all_day">Journée entière</string>
+    <string name="location">Lieu : %1$s</string>
+    <string name="next_event">Prochain événement</string>
+    <string name="error_network">Impossible de contacter NetYpareo. Vérifie ta connexion puis réessaie.</string>
+    <string name="error_http">NetYpareo a répondu avec le code HTTP %1$d. Vérifie que ton lien iCalendar est encore valide.</string>
+    <string name="error_invalid_calendar">La réponse reçue n’est pas un calendrier iCalendar valide.</string>
+    <string name="error_too_large">Le calendrier est trop volumineux pour être lu par l’application.</string>
+    <string name="error_invalid_url">Le lien iCalendar n’est pas valide.</string>
+    <string name="error_unknown">Une erreur inattendue est survenue.</string>
+    <string name="settings_title">Configuration</string>
+    <string name="calendar_url_label">Lien iCalendar NetYpareo</string>
+    <string name="calendar_url_placeholder">https://…</string>
+    <string name="show">Afficher</string>
+    <string name="hide">Masquer</string>
+    <string name="settings_url_help">Dans NetYpareo, ouvre ton calendrier puis copie le lien « iCalendar » ou « Format ICalendar ». Ce lien est personnel : ne le partage avec personne.</string>
+    <string name="storage_help">Le lien est chiffré sur cet appareil avec Android Keystore. Aucun mot de passe n’est demandé et aucune donnée n’est envoyée à un serveur tiers.</string>
+    <string name="settings_error_url">Saisis une URL HTTPS valide, sans identifiant ni fragment.</string>
+    <string name="delete_dialog_title">Supprimer le lien NetYpareo ?</string>
+    <string name="delete_dialog_body">Le lien chiffré et les événements affichés seront effacés de cet appareil.</string>
+    <string name="today">Aujourd’hui · %1$s</string>
+    <string name="tomorrow">Demain · %1$s</string>
 </resources>
