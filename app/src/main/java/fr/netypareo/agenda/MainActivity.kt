@@ -3,15 +3,30 @@ package fr.netypareo.agenda
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Text
+import androidx.activity.enableEdgeToEdge
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.lifecycle.viewmodel.compose.viewModel
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
+        val factory = AgendaViewModelFactory(applicationContext)
         setContent {
-            MaterialTheme {
-                Text("NetYpareo Agenda")
+            NetYpareoTheme {
+                val viewModel: AgendaViewModel = viewModel(factory = factory)
+                val state by viewModel.uiState.collectAsState()
+                AgendaScreen(
+                    state = state,
+                    onRefresh = viewModel::refresh,
+                    onCategorySelected = viewModel::onCategorySelected,
+                    onOpenSettings = viewModel::onOpenSettings,
+                    onDismissSettings = viewModel::onDismissSettings,
+                    onUrlInputChanged = viewModel::onUrlInputChanged,
+                    onSaveSettings = viewModel::onSaveSettings,
+                    onDeleteCalendar = viewModel::onDeleteCalendar
+                )
             }
         }
     }
